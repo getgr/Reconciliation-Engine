@@ -1,0 +1,39 @@
+============================================================
+RECONCILIATION EXCEPTION SUMMARY
+============================================================
+Total breaks flagged: 6507
+
+Tolerances applied:
+  Quantity tolerance:      0 units
+  Price tolerance:         1.0%
+  FX rate tolerance:       0.1%
+  Market value tolerance:  $1,000.00
+  Cash tolerance:          $250.00
+
+Breaks by type:
+  MARKET_VALUE_BREAK        2907
+  PRICE_BREAK               1540
+  QUANTITY_BREAK            1446
+  MISSING_ON_ACCOUNTING     415
+  FX_RATE_BREAK             117
+  MISSING_ON_CUSTODIAN      59
+  CASH_BREAK                23
+
+Breaks by account:
+  FUND P               533
+  FUND F               479
+  FUND E               478
+  FUND K               465
+  FUND J               464
+  FUND N               452
+  FUND L               436
+  FUND M               433
+  FUND O               419
+  FUND H               367
+  FUND A               362
+  FUND B               338
+  FUND D               333
+  FUND C               326
+  FUND I               323
+  FUND G               299
+============================================================

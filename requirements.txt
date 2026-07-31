@@ -1,0 +1,5 @@
+# Required only for the Streamlit UI (app.py).
+# The core engine (src/reconciliation_engine.py) and CLI have no dependencies
+# beyond the Python standard library.
+streamlit>=1.60.0
+pandas>=2.0.0
